@@ -1,0 +1,5 @@
+{
+  "name": "PPTX Analyzer & Streamlit Code Generator",
+  "description": "An AI-powered tool that analyzes PowerPoint structure and generates corresponding Streamlit Python code using Gemini.",
+  "requestFramePermissions": []
+}
